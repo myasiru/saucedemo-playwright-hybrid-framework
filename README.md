@@ -1,4 +1,5 @@
 # Playwright TypeScript Hybrid (UI + API) Test Automation Framework
+[![Playwright Tests](https://github.com/myasiru/saucedemo-playwright-hybrid-framework/actions/workflows/playwright.yml/badge.svg?branch=main)](https://github.com/myasiru/saucedemo-playwright-hybrid-framework/actions/workflows/playwright.yml)
 
 [![Playwright](https://img.shields.io/badge/Playwright-1.50+-45ba4b?style=for-the-badge&logo=playwright&logoColor=white)](https://playwright.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7+-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
